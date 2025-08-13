@@ -1,0 +1,11 @@
+{
+    "vault_addr": "https://vault.local:8200",
+    "vault_token": "ENC(gAAAAABof3zAFROCGbxqlNdP7-x9kBl6rqD8i6gNLWFbrVQv4vsBOxDXwZmGItUcJcWM7kFUjnkuhv7GUoHUcfgaOGDwrExB7jh3J48swkCUzW3Q25ingSE=)",
+    "unseal_keys":[
+        "ENC(gAAAAABof3zAUJzHI8aayx982mJXWn_1fwSr7YBC5LKCOLJUYdor0mYbDxSMa0gnDk2khxxt5CStwrWzDQJw66WP3cU6OvNlnKwqYktPo4prv9DTQHej6ts-kyF_w3UTGQDUGT6F7f-e)",
+        "ENC(gAAAAABof3zAJjIGt7HJxvsd1_j6-Y-ahnjaB7Fel-Oy4UM0wT2ZaeEWb2e5xH-f2z-Tb71cGabGkUZe-7Ci1kNSTgSZeoZXdBRMjdAkMiUHFgSa_9LkyaAOMTB7VFF-VKnqGHSf0ObC)",
+        "ENC(gAAAAABof3zAjvv5SlTNzk3FyZGg6tr-RheeWacYADCFjdgEp6nRnVl0p_rtUAX4SLg7j2HIF3DhGSKewe5ehDQqDgx6HXSBVVP8DC577sRc7IouWLZihDr44Nq8GioheZGnmLZ1WJKy)",
+        "ENC(gAAAAABof3zADn0AdZZb_V7MXqfGds4c_d5pTMaAwjsujP6ciN4lJ7Kn68OoIbB4W1l41QtFyoVlOYsAr6I6-80v7lEq_0rgAgtlN06yJiHd21qnJQsdoYzMlX5sqiAgKEEwBI1Jp1EC)",
+        "ENC(gAAAAABof3zAOhwlXPTrhpVXGuaQYblbsd62AcSlU0AGPuS8IRsHOKaQdYHST-MmvI_tD3piWy9RW-gIVptTwn0kn7tlNbDy19Yw4r7wWHPTyuhGEx0VSzcYgd2SHEZdI7VzHK9hCFVa)"
+    ]
+} 
